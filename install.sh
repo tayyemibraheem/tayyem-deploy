@@ -17,7 +17,7 @@
 #   TDP_ROUTER_PORT=8480 in nginx mode, the local port Nginx forwards to
 set -euo pipefail
 
-TDP_IMAGE="${TDP_IMAGE:-ghcr.io/mrtayyem/tayyem-deploy:latest}"
+TDP_IMAGE="${TDP_IMAGE:-ghcr.io/tayyemibraheem/tayyem-deploy:latest}"
 APP_DIR=/opt/tayyem-deploy
 DATA_DIR=/var/lib/tayyem-deploy
 # A re-run keeps the choices of the first install unless they're given again.

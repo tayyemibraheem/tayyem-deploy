@@ -11,7 +11,7 @@ COPY panel/ ./
 RUN npm run build && npm prune --omit=dev --no-audit --no-fund && rm -rf node_modules/cpu-features
 
 FROM node:24-alpine
-LABEL org.opencontainers.image.source="https://github.com/MrTayyem/tayyem-deploy" \
+LABEL org.opencontainers.image.source="https://github.com/tayyemibraheem/tayyem-deploy" \
       org.opencontainers.image.description="Tayyem Deploy: deploy apps to your own server from a web page" \
       org.opencontainers.image.url="https://services.tayyem.dev/deploy"
 RUN apk add --no-cache git docker-cli docker-cli-buildx tini ca-certificates

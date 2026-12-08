@@ -1,5 +1,5 @@
 # Tests, then builds the panel image for amd64 and arm64 and publishes it to
-# ghcr.io/mrtayyem/tayyem-deploy (tags: latest and the panel's version).
+# ghcr.io/tayyemibraheem/tayyem-deploy (tags: latest and the panel's version).
 name: Image
 
 on:
@@ -54,7 +54,7 @@ jobs:
           push: true
           build-args: VERSION=${{ steps.meta.outputs.version }}
           tags: |
-            ghcr.io/mrtayyem/tayyem-deploy:latest
-            ghcr.io/mrtayyem/tayyem-deploy:${{ steps.meta.outputs.version }}
+            ghcr.io/tayyemibraheem/tayyem-deploy:latest
+            ghcr.io/tayyemibraheem/tayyem-deploy:${{ steps.meta.outputs.version }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
